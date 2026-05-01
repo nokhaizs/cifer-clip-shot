@@ -25,3 +25,10 @@ Include accuracy, Recall@1, Recall@5, F1 score, and confusion matrices.
 
 ## Reflection
 This project helped me understand zero-shot learning, prompt engineering, image-text embeddings, and model evaluation.
+Conclusion:
+The results show that prompt ensembling improves retrieval performance over baseline prompts, but gains are limited. 
+The linear probe significantly outperforms zero-shot classification, showing that learned representations from CLIP can be further improved with supervised learning.
+Failure Analysis:
+CLIP struggled with low-resolution CIFAR images, especially distinguishing similar classes such as cat vs dog.
+Misclassifications often occurred when objects were small or unclear.
+This suggests CLIP performs better on high-resolution natural images.
